@@ -28,6 +28,9 @@ public class Event {
     @Column(nullable = false)
     private String venue;
 
+    @Column(nullable = false)
+    private int numberOfSeats;
+
     @Column(name = "event_time", nullable = false)
     private LocalDateTime eventTime;
 }

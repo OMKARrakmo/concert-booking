@@ -30,5 +30,5 @@ public class Wallet {
     private User user;
 
     @Column(nullable = false, precision = 19, scale = 2)
-    private BigDecimal balance;
+    private BigDecimal balance= BigDecimal.valueOf(10000);
 }
