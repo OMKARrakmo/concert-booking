@@ -1,3 +1,14 @@
 spring:
   application:
     name: ticketbooking
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:ticketbooking}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:students}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
